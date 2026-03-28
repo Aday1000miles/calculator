@@ -1,2 +1,1 @@
-# calculator
-a calculator py can change as an exe
+import tkinter as tk
